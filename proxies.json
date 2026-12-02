@@ -1,92 +1,92 @@
 [
     {
-        "server": "37.114.37.93",
+        "server": "91.234.147.26",
         "port": 443,
-        "secret": "ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
-        "latency": 115
+        "secret": "00000000000000000000000000000000",
+        "latency": 88
     },
     {
-        "server": "87.248.144.254",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 119
+        "server": "188.137.238.157",
+        "port": 443,
+        "secret": "ee03875d59a8811ad19f914ecb9a8919",
+        "latency": 88
     },
     {
-        "server": "89.34.219.173",
+        "server": "palange-joybar.im.afusbansdkfi.info",
         "port": 8443,
-        "secret": "95289ad6fde8e311b3b3e2747d083a9f",
-        "latency": 119
+        "secret": "1603010200010001fc030386e24c3add",
+        "latency": 89
     },
     {
-        "server": "87.248.144.49",
-        "port": 2096,
+        "server": "162.55.45.247",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "latency": 92
+    },
+    {
+        "server": "91.107.172.155",
+        "port": 443,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 121
+        "latency": 92
     },
     {
-        "server": "79.137.196.223",
-        "port": 15443,
-        "secret": "ee5d739d0cab70b86961816e3a9c27d4c17777772e636c6f7564666c6172652e636f6d",
-        "latency": 123
-    },
-    {
-        "server": "87.248.144.60",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 124
-    },
-    {
-        "server": "87.248.144.152",
-        "port": 8880,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 124
-    },
-    {
-        "server": "188.40.68.147",
+        "server": "88.99.211.15",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 125
+        "latency": 92
+    },
+    {
+        "server": "85.133.199.21",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 93
+    },
+    {
+        "server": "87.248.144.252",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 93
+    },
+    {
+        "server": "167.233.159.133",
+        "port": 8443,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "latency": 94
+    },
+    {
+        "server": "176.117.107.149",
+        "port": 443,
+        "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+        "latency": 98
+    },
+    {
+        "server": "132.243.255.213",
+        "port": 8443,
+        "secret": "ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476",
+        "latency": 102
     },
     {
         "server": "79.137.196.223",
         "port": 7443,
         "secret": "eeeeb30662ee79541fb143515ad872d2e9dd7777772e636c6f7564666c6172652e636f6d",
-        "latency": 125
+        "latency": 102
     },
     {
         "server": "79.137.196.223",
-        "port": 3443,
-        "secret": "eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d",
-        "latency": 126
+        "port": 14443,
+        "secret": "ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
+        "latency": 103
     },
     {
-        "server": "49.12.211.210",
-        "port": 443,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 127
-    },
-    {
-        "server": "91.107.150.42",
+        "server": "jhndoes.co.uk",
         "port": 8443,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 128
+        "latency": 104
     },
     {
-        "server": "87.248.144.154",
-        "port": 8880,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 133
-    },
-    {
-        "server": "www.zone51.online",
-        "port": 443,
-        "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
-        "latency": 136
-    },
-    {
-        "server": "65.109.106.132",
-        "port": 443,
-        "secret": "dd79e7010200010007f0030386e24c3add",
-        "latency": 136
+        "server": "79.137.196.223",
+        "port": 4443,
+        "secret": "eeee4026e99e99216664b0cb156da676d7707777772e636c6f7564666c6172652e636f6d",
+        "latency": 108
     }
 ]
