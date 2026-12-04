@@ -1,92 +1,92 @@
 [
     {
-        "server": "172.65.172.190",
+        "server": "palange-joybar.im.afusbansdkfi.info",
         "port": 8443,
+        "secret": "1603010200010001fc030386e24c3add",
+        "latency": 49
+    },
+    {
+        "server": "89.251.9.189",
+        "port": 443,
+        "secret": "ee1a8d4c7b70e219e1dc5262c905dca665707833352e7361666573656c6c65722e6972",
+        "latency": 56
+    },
+    {
+        "server": "217.144.187.230",
+        "port": 443,
+        "secret": "ee68ae8284982465dfcb198342d01cdedb6f7a6f6e2e7275",
+        "latency": 144
+    },
+    {
+        "server": "85.133.200.154",
+        "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 9
+        "latency": 146
     },
     {
-        "server": "85.133.219.11",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 133
-    },
-    {
-        "server": "87.248.144.40",
+        "server": "87.248.144.253",
         "port": 2096,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 134
+        "latency": 148
     },
     {
-        "server": "167.233.158.211",
+        "server": "178.105.94.162",
         "port": 443,
-        "secret": "ee75697eb1d5af1c6eeef31a41ccf7d77369722e70726f61736973742e636c",
-        "latency": 135
+        "secret": "ee549cd1053722b9e44e7241da6019531d69722e746f74616c6c796e6f74782e636f6d",
+        "latency": 152
     },
     {
-        "server": "85.133.219.12",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 138
+        "server": "87.248.144.155",
+        "port": 8880,
+        "secret": "dd1603010200010001fc030386e24c3add",
+        "latency": 153
     },
     {
-        "server": "2.31.114.230",
+        "server": "79.137.196.223",
+        "port": 20443,
+        "secret": "ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d",
+        "latency": 154
+    },
+    {
+        "server": "87.248.144.152",
+        "port": 8880,
+        "secret": "dd1603010200010001fc030386e24c3add",
+        "latency": 156
+    },
+    {
+        "server": "87.248.144.249",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 156
+    },
+    {
+        "server": "176.117.107.114",
+        "port": 2096,
+        "secret": "dd924cc60d4b4125004eda4b6102f348e1",
+        "latency": 158
+    },
+    {
+        "server": "91.98.106.127",
         "port": 443,
-        "secret": "ee63e49cb98ce10634005da11cef6f9f7369722e6368616e63686f616c686f6d62726f2e636c",
-        "latency": 139
+        "secret": "eeb366ce9885366260885c14898739a11869722e6368616e63686f616c686f6d62726f2e636c",
+        "latency": 158
     },
     {
         "server": "178.105.249.190",
         "port": 8443,
         "secret": "dd104462821249bd7ac519130220c25d09",
-        "latency": 141
+        "latency": 159
     },
     {
-        "server": "87.248.144.151",
-        "port": 8880,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 142
-    },
-    {
-        "server": "79.137.196.223",
-        "port": 19443,
-        "secret": "ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d",
-        "latency": 153
-    },
-    {
-        "server": "79.137.196.223",
-        "port": 3443,
-        "secret": "eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d",
-        "latency": 154
-    },
-    {
-        "server": "132.243.255.213",
-        "port": 8443,
-        "secret": "ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476",
-        "latency": 156
-    },
-    {
-        "server": "79.137.196.223",
-        "port": 18443,
-        "secret": "eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d",
-        "latency": 157
-    },
-    {
-        "server": "day.lavazem4.co.uk",
-        "port": 2053,
+        "server": "172.104.203.20",
+        "port": 4366,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 158
+        "latency": 159
     },
     {
-        "server": "https-dns.dnstls.info",
+        "server": "168.119.142.41",
         "port": 443,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 160
-    },
-    {
-        "server": "ving.mozitop.co.uk",
-        "port": 8443,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 167
+        "secret": "dd79e7010200010007f0030386e24c3add",
+        "latency": 161
     }
 ]
