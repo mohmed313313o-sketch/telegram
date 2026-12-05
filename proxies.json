@@ -1,92 +1,92 @@
 [
     {
-        "server": "83.243.86.243",
-        "port": 7443,
+        "server": "172.65.172.190",
+        "port": 8443,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 112
+        "latency": 1
     },
     {
-        "server": "116.202.10.213",
+        "server": "31.57.250.144",
+        "port": 2053,
+        "secret": "ee2814374ffaea8e31bc5a78ea4e775c91646c2e676f6f676c652e636f6d",
+        "latency": 140
+    },
+    {
+        "server": "91.234.147.37",
+        "port": 2020,
+        "secret": "00000000000000000000000000000000",
+        "latency": 143
+    },
+    {
+        "server": "45.192.192.130",
+        "port": 5559,
+        "secret": "eef86321c944d5de54438a8b027e1e5707617a7572652e6d6963726f736f66742e636f6d",
+        "latency": 146
+    },
+    {
+        "server": "au.telechatgram.in",
+        "port": 8443,
+        "secret": "ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d",
+        "latency": 147
+    },
+    {
+        "server": "87.248.144.158",
+        "port": 8880,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "latency": 149
+    },
+    {
+        "server": "194.60.228.122",
+        "port": 8880,
+        "secret": "dd1603010200010001fc030386e24c3add",
+        "latency": 149
+    },
+    {
+        "server": "85.133.219.16",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 114
+        "latency": 149
     },
     {
-        "server": "87.248.144.157",
+        "server": "87.248.144.220",
         "port": 8880,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 114
-    },
-    {
-        "server": "167.233.159.133",
-        "port": 8443,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 118
-    },
-    {
-        "server": "91.107.172.243",
-        "port": 8443,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 119
-    },
-    {
-        "server": "85.133.200.236",
-        "port": 443,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 121
-    },
-    {
-        "server": "87.248.129.118",
-        "port": 8880,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 121
-    },
-    {
-        "server": "91.107.150.42",
-        "port": 8443,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 123
-    },
-    {
-        "server": "162.55.45.247",
-        "port": 8443,
         "secret": "dd104462821249bd7ac519130220c25d09",
-        "latency": 126
+        "latency": 151
     },
     {
-        "server": "132.243.255.213",
-        "port": 8443,
-        "secret": "ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476",
-        "latency": 128
+        "server": "85.133.200.231",
+        "port": 443,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "latency": 153
+    },
+    {
+        "server": "87.248.144.153",
+        "port": 8880,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "latency": 157
     },
     {
         "server": "79.137.196.223",
-        "port": 14443,
-        "secret": "ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
-        "latency": 129
+        "port": 19443,
+        "secret": "ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d",
+        "latency": 157
     },
     {
-        "server": "5.222.38.9",
+        "server": "79.137.196.223",
+        "port": 13443,
+        "secret": "eee06596f5753c0dc9b56fe4864a4665e57777772e636c6f7564666c6172652e636f6d",
+        "latency": 158
+    },
+    {
+        "server": "85.133.199.22",
         "port": 8443,
-        "secret": "1603010200010001fc030386e24c3add",
-        "latency": 133
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 158
     },
     {
-        "server": "2.31.193.63",
-        "port": 443,
-        "secret": "dda9c3ae8c0867da2a3dddddf0f277f472",
-        "latency": 133
-    },
-    {
-        "server": "5.222.76.65",
+        "server": "88.99.211.15",
         "port": 8443,
-        "secret": "1603010200010001fc030386e24c3add",
-        "latency": 135
-    },
-    {
-        "server": "5.222.1.7",
-        "port": 8443,
-        "secret": "dd104462821249bd7ac519130220c25d09",
-        "latency": 136
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 159
     }
 ]
