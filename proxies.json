@@ -1,92 +1,92 @@
 [
     {
-        "server": "mci.ertasf.co.uk",
-        "port": 8443,
-        "secret": "dd104462821249bd7ac519130220c25d09",
-        "latency": 81
-    },
-    {
-        "server": "194.29.79.237",
-        "port": 2525,
-        "secret": "ee3fcb4fcc915ac5126d5455fabded9b567777772e636c6f7564666c6172652e636f6d",
-        "latency": 112
-    },
-    {
-        "server": "87.248.144.215",
-        "port": 8880,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 114
-    },
-    {
-        "server": "85.133.199.20",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 120
-    },
-    {
-        "server": "85.133.196.35",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 121
-    },
-    {
-        "server": "87.248.144.214",
-        "port": 8880,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 121
-    },
-    {
-        "server": "5.75.221.152",
-        "port": 443,
-        "secret": "dddcbe47fff1d7ae80ff77d32974666eb7",
-        "latency": 124
-    },
-    {
-        "server": "176.117.107.91",
+        "server": "176.117.107.179",
         "port": 443,
         "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
-        "latency": 124
+        "latency": 100
     },
     {
-        "server": "87.248.144.222",
+        "server": "85.133.200.149",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 106
+    },
+    {
+        "server": "87.248.149.212",
+        "port": 8880,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "latency": 106
+    },
+    {
+        "server": "85.133.199.16",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 107
+    },
+    {
+        "server": "87.248.144.81",
+        "port": 2083,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 107
+    },
+    {
+        "server": "87.248.144.159",
         "port": 8880,
         "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 124
+        "latency": 108
     },
     {
-        "server": "87.248.149.222",
-        "port": 8880,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 126
-    },
-    {
-        "server": "87.248.149.223",
-        "port": 8880,
-        "secret": "dd104462821249bd7ac519130220c25d09",
-        "latency": 126
-    },
-    {
-        "server": "85.133.200.237",
+        "server": "194.120.230.120",
         "port": 443,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 127
+        "secret": "dd79e7010200010007f0030386e24c3add",
+        "latency": 108
     },
     {
-        "server": "87.248.144.155",
+        "server": "87.248.144.167",
         "port": 8880,
         "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 128
+        "latency": 108
+    },
+    {
+        "server": "87.248.144.40",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 108
     },
     {
         "server": "79.137.196.223",
-        "port": 443,
-        "secret": "eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
-        "latency": 129
+        "port": 14443,
+        "secret": "ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
+        "latency": 109
     },
     {
-        "server": "91.107.147.91",
+        "server": "91.107.151.60",
         "port": 8443,
         "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 130
+        "latency": 112
+    },
+    {
+        "server": "5.75.221.226",
+        "port": 443,
+        "secret": "dd9990bb0415eb3483cb983a5d6c7b4e7e",
+        "latency": 115
+    },
+    {
+        "server": "79.137.196.223",
+        "port": 18443,
+        "secret": "eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d",
+        "latency": 116
+    },
+    {
+        "server": "napoli.goooalir.co.uk",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "latency": 119
+    },
+    {
+        "server": "plus.khorshid.co.uk",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 119
     }
 ]
