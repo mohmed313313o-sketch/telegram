@@ -1,56 +1,26 @@
 [
     {
-        "server": "185.19.33.212",
+        "server": "torobchesho.co.uk",
         "port": 443,
-        "secret": "dd07b443fdee53dba88e5faf5d058a82d9",
-        "latency": 83
+        "secret": "ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b",
+        "latency": 30
     },
     {
-        "server": "85.133.219.16",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
+        "server": "176.117.107.173",
+        "port": 443,
+        "secret": "ee069ee6b0062433878e00a9b356a549ed6769746875622e636f6d",
+        "latency": 84
+    },
+    {
+        "server": "91.234.147.64",
+        "port": 443,
+        "secret": "00000000000000000000000000000000",
         "latency": 85
     },
     {
-        "server": "37.114.37.93",
-        "port": 443,
-        "secret": "ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
-        "latency": 89
-    },
-    {
-        "server": "185.19.33.209",
-        "port": 443,
-        "secret": "dd07b443fdee53dba88e5faf5d058a82d9",
-        "latency": 89
-    },
-    {
-        "server": "62.60.184.21",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 90
-    },
-    {
-        "server": "87.248.144.220",
-        "port": 8880,
-        "secret": "dd104462821249bd7ac519130220c25d09",
-        "latency": 90
-    },
-    {
-        "server": "85.133.200.210",
+        "server": "37.49.229.43",
         "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 90
-    },
-    {
-        "server": "87.248.144.70",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 90
-    },
-    {
-        "server": "62.60.184.100",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
+        "secret": "dd71889eb517157210d61df330a5f11d95",
         "latency": 90
     },
     {
@@ -60,33 +30,63 @@
         "latency": 90
     },
     {
-        "server": "87.248.144.92",
-        "port": 2053,
+        "server": "87.248.144.81",
+        "port": 2083,
         "secret": "79e344818749bd7ac519130220c25d09",
         "latency": 90
     },
     {
-        "server": "62.60.190.4",
-        "port": 2020,
-        "secret": "00000000000000000000000000000000",
+        "server": "87.248.144.110",
+        "port": 7443,
+        "secret": "104462821249bd7ac519130220c25d09",
         "latency": 90
+    },
+    {
+        "server": "62.60.184.220",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 91
+    },
+    {
+        "server": "85.133.200.155",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 91
+    },
+    {
+        "server": "85.133.200.243",
+        "port": 1234,
+        "secret": "ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d",
+        "latency": 91
+    },
+    {
+        "server": "217.144.187.230",
+        "port": 443,
+        "secret": "ee68ae8284982465dfcb198342d01cdedb6f7a6f6e2e7275",
+        "latency": 91
+    },
+    {
+        "server": "87.248.144.220",
+        "port": 8880,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "latency": 91
+    },
+    {
+        "server": "162.19.156.148",
+        "port": 443,
+        "secret": "dd1888fa54d5a5382fba0cfe80fdfbafef",
+        "latency": 92
     },
     {
         "server": "85.133.200.232",
         "port": 443,
         "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 91
-    },
-    {
-        "server": "87.248.144.50",
-        "port": 2083,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 91
-    },
-    {
-        "server": "62.60.184.17",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
         "latency": 92
+    },
+    {
+        "server": "79.137.196.223",
+        "port": 18443,
+        "secret": "eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d",
+        "latency": 94
     }
 ]
