@@ -3,90 +3,90 @@
         "server": "us-ohio-aws.matialz.xyz",
         "port": 443,
         "secret": "eeb6f54361d01784907499436b4061df1c7777772e676f6f676c652e636f6d",
-        "latency": 63
+        "latency": 45
     },
     {
-        "server": "85.133.219.16",
+        "server": "31.77.57.248",
+        "port": 443,
+        "secret": "ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d",
+        "latency": 88
+    },
+    {
+        "server": "51.158.213.119",
+        "port": 443,
+        "secret": "ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
+        "latency": 89
+    },
+    {
+        "server": "85.133.219.34",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 145
-    },
-    {
-        "server": "85.133.200.154",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 145
-    },
-    {
-        "server": "87.248.144.49",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 145
+        "latency": 90
     },
     {
         "server": "62.60.184.60",
         "port": 2083,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 146
+        "latency": 90
     },
     {
-        "server": "62.60.184.70",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 147
+        "server": "85.133.219.14",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 90
     },
     {
-        "server": "62.60.184.137",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 149
-    },
-    {
-        "server": "62.60.184.65",
+        "server": "85.133.200.154",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 149
+        "latency": 90
     },
     {
-        "server": "62.60.184.21",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 149
+        "server": "87.248.149.203",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 91
     },
     {
-        "server": "87.248.144.213",
-        "port": 8880,
-        "secret": "dd79e344818749bd7ac519130220c25d09",
-        "latency": 150
+        "server": "87.248.144.92",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 93
+    },
+    {
+        "server": "195.10.227.48",
+        "port": 443,
+        "secret": "5ec23bf5a3e0af6002eedf02a9577237",
+        "latency": 93
+    },
+    {
+        "server": "176.65.135.69",
+        "port": 443,
+        "secret": "dd79e7010200010007f0030386e24c3add",
+        "latency": 94
+    },
+    {
+        "server": "141.98.210.223",
+        "port": 443,
+        "secret": "d0f69dde9476305b00dff0428839f5b8",
+        "latency": 96
     },
     {
         "server": "91.107.170.11",
         "port": 8443,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 151
+        "latency": 97
     },
     {
-        "server": "87.248.144.18",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 152
+        "server": "79.137.196.223",
+        "port": 6443,
+        "secret": "eeee121e233e90f2720d1154f701937cc5b67777772e636c6f7564666c6172652e636f6d",
+        "latency": 100
     },
     {
-        "server": "5.22.223.51",
-        "port": 443,
-        "secret": "ee4d9ab7e12eb0566ed3711363f7da88247777772e70636d61672e636f6d",
-        "latency": 158
-    },
-    {
-        "server": "www.esantion.info",
-        "port": 2020,
-        "secret": "00000000000000000000000000000000",
-        "latency": 159
-    },
-    {
-        "server": "dunequill.ashwren.xyz",
-        "port": 443,
-        "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
-        "latency": 162
+        "server": "79.137.196.223",
+        "port": 21443,
+        "secret": "ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d",
+        "latency": 103
     }
 ]
