@@ -1,92 +1,92 @@
 [
     {
-        "server": "62.60.223.30",
-        "port": 8080,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 147
+        "server": "217.28.130.54",
+        "port": 8443,
+        "secret": "ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
+        "latency": 7
     },
     {
-        "server": "85.133.196.45",
+        "server": "144.202.7.234",
+        "port": 443,
+        "secret": "dd34efeb2189f8403594e86d7eb740813c",
+        "latency": 8
+    },
+    {
+        "server": "139.162.185.240",
+        "port": 443,
+        "secret": "ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f",
+        "latency": 85
+    },
+    {
+        "server": "45.94.31.240",
+        "port": 443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 89
+    },
+    {
+        "server": "51.158.213.119",
+        "port": 443,
+        "secret": "ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
+        "latency": 95
+    },
+    {
+        "server": "85.133.199.193",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 147
+        "latency": 96
     },
     {
-        "server": "85.133.196.50",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
-    },
-    {
-        "server": "62.60.223.25",
-        "port": 8080,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
-    },
-    {
-        "server": "85.133.196.35",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
-    },
-    {
-        "server": "62.60.184.100",
+        "server": "62.60.184.120",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 153
-    },
-    {
-        "server": "91.234.147.63",
-        "port": 443,
-        "secret": "00000000000000000000000000000000",
-        "latency": 154
-    },
-    {
-        "server": "87.248.149.203",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 155
-    },
-    {
-        "server": "62.60.184.14",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 157
-    },
-    {
-        "server": "62.60.184.13",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 157
-    },
-    {
-        "server": "80.47.31.106",
-        "port": 443,
-        "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65",
-        "latency": 159
+        "latency": 96
     },
     {
         "server": "87.248.144.92",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 162
+        "latency": 97
     },
     {
-        "server": "yyfdchiyf.co.uk",
-        "port": 443,
+        "server": "62.60.184.13",
+        "port": 8880,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 167
+        "latency": 99
     },
     {
-        "server": "176.117.107.143",
-        "port": 2525,
-        "secret": "eee0232905d12a6933bafc5dc04626bba67777772e636c6f7564666c6172652e636f6d",
-        "latency": 168
+        "server": "31.76.240.2",
+        "port": 8443,
+        "secret": "ee322f4b1aa92ede1744c465edaf0f47e36d61782e6d616b736d716b732e6f6e6c696e65",
+        "latency": 100
     },
     {
-        "server": "146.103.41.211",
+        "server": "cdn.donttouchmeon.com",
+        "port": 2053,
+        "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
+        "latency": 101
+    },
+    {
+        "server": "91.107.130.215",
         "port": 443,
-        "secret": "ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d",
-        "latency": 171
+        "secret": "eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376",
+        "latency": 105
+    },
+    {
+        "server": "79.137.196.223",
+        "port": 2443,
+        "secret": "eeeed28dc05b23b7ccba27a3d352abf1467c7777772e636c6f7564666c6172652e636f6d",
+        "latency": 107
+    },
+    {
+        "server": "iphone.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "6fad7a2d1f258d09a776c9242ff16872",
+        "latency": 108
+    },
+    {
+        "server": "79.137.196.223",
+        "port": 3443,
+        "secret": "eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d",
+        "latency": 109
     }
 ]
