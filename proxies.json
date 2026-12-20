@@ -1,92 +1,92 @@
 [
     {
-        "server": "91.234.147.101",
-        "port": 443,
-        "secret": "00000000000000000000000000000000",
-        "latency": 140
-    },
-    {
-        "server": "87.248.144.40",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 145
-    },
-    {
-        "server": "62.60.184.25",
-        "port": 8880,
+        "server": "62.60.223.30",
+        "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 145
+        "latency": 147
     },
     {
-        "server": "176.57.69.182",
-        "port": 53627,
-        "secret": "ee42eb79c1df22d7be6de261ce63082a4d31632e7275",
-        "latency": 145
+        "server": "85.133.196.45",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 147
     },
     {
-        "server": "85.133.199.193",
+        "server": "85.133.196.50",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
         "latency": 148
     },
     {
-        "server": "31.77.57.248",
-        "port": 443,
-        "secret": "ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d",
+        "server": "62.60.223.25",
+        "port": 8080,
+        "secret": "104462821249bd7ac519130220c25d09",
         "latency": 148
+    },
+    {
+        "server": "85.133.196.35",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 148
+    },
+    {
+        "server": "62.60.184.100",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 153
+    },
+    {
+        "server": "91.234.147.63",
+        "port": 443,
+        "secret": "00000000000000000000000000000000",
+        "latency": 154
     },
     {
         "server": "87.248.149.203",
         "port": 2096,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 150
+        "latency": 155
+    },
+    {
+        "server": "62.60.184.14",
+        "port": 8880,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 157
     },
     {
         "server": "62.60.184.13",
         "port": 8880,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 151
+        "latency": 157
     },
     {
-        "server": "176.117.107.152",
+        "server": "80.47.31.106",
         "port": 443,
-        "secret": "ee9a205e18fce3b5211ff3e467fe0a53ac7777772e636c6f7564666c6172652e636f6d",
-        "latency": 153
+        "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65",
+        "latency": 159
     },
     {
-        "server": "168.119.142.41",
-        "port": 443,
-        "secret": "dd79e7010200010007f0030386e24c3add",
-        "latency": 153
+        "server": "87.248.144.92",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 162
     },
     {
-        "server": "45.94.31.200",
+        "server": "yyfdchiyf.co.uk",
         "port": 443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 154
+        "latency": 167
     },
     {
-        "server": "31.76.241.117",
-        "port": 9443,
-        "secret": "ee2728150856860d281b3336589e9e089f7275747562652e7275",
-        "latency": 155
+        "server": "176.117.107.143",
+        "port": 2525,
+        "secret": "eee0232905d12a6933bafc5dc04626bba67777772e636c6f7564666c6172652e636f6d",
+        "latency": 168
     },
     {
-        "server": "193.23.212.221",
+        "server": "146.103.41.211",
         "port": 443,
-        "secret": "eee37d2ac00492bf7c77672c84a4a00c4364756e652e6c69746536342e746f70",
-        "latency": 155
-    },
-    {
-        "server": "79.137.196.223",
-        "port": 443,
-        "secret": "eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
-        "latency": 155
-    },
-    {
-        "server": "85.133.196.80",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 155
+        "secret": "ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d",
+        "latency": 171
     }
 ]
