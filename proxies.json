@@ -1,92 +1,92 @@
 [
     {
-        "server": "85.133.196.45",
+        "server": "217.28.130.54",
         "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 87
-    },
-    {
-        "server": "85.133.196.65",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 88
+        "secret": "ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
+        "latency": 67
     },
     {
         "server": "82.39.154.188",
         "port": 8880,
         "secret": "eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d",
-        "latency": 89
+        "latency": 145
     },
     {
-        "server": "212.108.98.126",
-        "port": 8443,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 89
-    },
-    {
-        "server": "87.248.144.191",
-        "port": 2096,
+        "server": "87.248.144.81",
+        "port": 2083,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 90
+        "latency": 147
     },
     {
-        "server": "85.133.199.86",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 90
-    },
-    {
-        "server": "45.94.31.240",
-        "port": 443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 91
-    },
-    {
-        "server": "62.60.184.220",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 91
-    },
-    {
-        "server": "62.60.184.120",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 91
-    },
-    {
-        "server": "87.248.144.141",
+        "server": "62.60.184.210",
         "port": 8880,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 91
+        "latency": 147
     },
     {
-        "server": "62.60.184.230",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 92
-    },
-    {
-        "server": "85.133.219.34",
+        "server": "85.133.196.65",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 94
+        "latency": 149
+    },
+    {
+        "server": "85.133.199.19",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 150
     },
     {
         "server": "62.60.184.11",
         "port": 8880,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 94
+        "latency": 151
     },
     {
         "server": "62.60.184.65",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 95
+        "latency": 151
     },
     {
-        "server": "62.60.184.22",
-        "port": 8880,
+        "server": "212.108.98.24",
+        "port": 8443,
+        "secret": "dd1603010200010001fc030386e24c3add",
+        "latency": 152
+    },
+    {
+        "server": "62.60.223.65",
+        "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 95
+        "latency": 152
+    },
+    {
+        "server": "79.137.196.223",
+        "port": 1443,
+        "secret": "eeee52288a1c9bf20ef3423488f8418c3f087777772e636c6f7564666c6172652e636f6d",
+        "latency": 152
+    },
+    {
+        "server": "62.60.223.45",
+        "port": 8080,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 152
+    },
+    {
+        "server": "85.133.196.70",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 153
+    },
+    {
+        "server": "85.133.199.131",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 153
+    },
+    {
+        "server": "91.98.133.81",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "latency": 153
     }
 ]
