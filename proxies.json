@@ -1,92 +1,92 @@
 [
     {
-        "server": "185.99.135.31",
-        "port": 4430,
-        "secret": "ee6f5287d83bff30ca701993886bb4acd67777772e636c6f7564666c6172652e636f6d",
-        "latency": 112
-    },
-    {
-        "server": "85.133.196.45",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 113
-    },
-    {
-        "server": "194.29.79.31",
-        "port": 8443,
-        "secret": "dd97263db18109de200103a1edac6c20a7",
-        "latency": 113
-    },
-    {
         "server": "62.60.223.35",
         "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 113
+        "latency": 88
     },
     {
-        "server": "82.39.154.188",
-        "port": 8880,
-        "secret": "eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d",
-        "latency": 114
-    },
-    {
-        "server": "89.34.219.173",
-        "port": 8443,
-        "secret": "95289ad6fde8e311b3b3e2747d083a9f",
-        "latency": 115
-    },
-    {
-        "server": "62.60.184.21",
-        "port": 8880,
+        "server": "62.60.223.25",
+        "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 116
+        "latency": 88
     },
     {
-        "server": "85.133.219.36",
+        "server": "176.117.107.219",
         "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 116
+        "secret": "dd78454993a1ea59519e4acd62f6193732",
+        "latency": 88
+    },
+    {
+        "server": "62.60.184.116",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 90
     },
     {
         "server": "87.248.144.40",
         "port": 2096,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 117
+        "latency": 90
     },
     {
-        "server": "85.133.199.87",
+        "server": "45.94.31.200",
+        "port": 443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 90
+    },
+    {
+        "server": "85.133.196.45",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 117
+        "latency": 90
     },
     {
-        "server": "87.248.144.92",
+        "server": "85.133.219.34",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 90
+    },
+    {
+        "server": "13.140.28.32",
+        "port": 80,
+        "secret": "eefc56fb73c972a2309c4787bc1364c2207777772e636c6f7564666c6172652e636f6d",
+        "latency": 92
+    },
+    {
+        "server": "media.rabotaet.online",
+        "port": 443,
+        "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
+        "latency": 93
+    },
+    {
+        "server": "62.60.184.100",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 117
+        "latency": 94
     },
     {
-        "server": "85.133.199.192",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 117
+        "server": "159.195.59.51",
+        "port": 443,
+        "secret": "eeec0d71275a60debd49a67b368a793810706574726f766963682e7275",
+        "latency": 94
     },
     {
-        "server": "62.60.184.13",
+        "server": "87.248.144.141",
         "port": 8880,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 117
+        "latency": 94
     },
     {
-        "server": "62.60.184.17",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 117
+        "server": "62.60.184.63",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 95
     },
     {
-        "server": "85.133.199.131",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 118
+        "server": "31.76.241.117",
+        "port": 9443,
+        "secret": "ee2728150856860d281b3336589e9e089f7275747562652e7275",
+        "latency": 96
     }
 ]
