@@ -1,92 +1,92 @@
 [
     {
-        "server": "0418.ir.meli-n13.info",
+        "server": "217.28.130.54",
         "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 106
-    },
-    {
-        "server": "212.118.53.195",
-        "port": 443,
-        "secret": "dd4482437e89f9af8929514eee7faaf61f",
-        "latency": 134
+        "secret": "ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
+        "latency": 69
     },
     {
         "server": "45.43.92.149",
         "port": 443,
         "secret": "dd91e22862830fa52c8ccba7309574af6b",
-        "latency": 145
+        "latency": 139
+    },
+    {
+        "server": "85.133.219.15",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 141
     },
     {
         "server": "62.60.223.10",
         "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 147
+        "latency": 143
+    },
+    {
+        "server": "194.60.228.91",
+        "port": 8880,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 146
+    },
+    {
+        "server": "62.60.184.100",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 146
+    },
+    {
+        "server": "194.60.228.88",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 149
+    },
+    {
+        "server": "85.133.199.193",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 149
+    },
+    {
+        "server": "82.39.154.188",
+        "port": 8880,
+        "secret": "eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d",
+        "latency": 149
+    },
+    {
+        "server": "62.60.184.19",
+        "port": 8880,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 149
+    },
+    {
+        "server": "85.133.196.105",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 150
+    },
+    {
+        "server": "web.esantion.info",
+        "port": 2020,
+        "secret": "00000000000000000000000000000000",
+        "latency": 150
     },
     {
         "server": "62.60.223.25",
         "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 147
+        "latency": 150
     },
     {
-        "server": "62.60.223.65",
+        "server": "62.60.223.70",
         "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 147
-    },
-    {
-        "server": "62.60.223.30",
-        "port": 8080,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
-    },
-    {
-        "server": "85.133.196.125",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
-    },
-    {
-        "server": "87.248.144.92",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 149
-    },
-    {
-        "server": "parts.kemerovo.online",
-        "port": 443,
-        "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
-        "latency": 149
-    },
-    {
-        "server": "62.60.184.120",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
         "latency": 150
     },
     {
-        "server": "85.133.219.41",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 150
-    },
-    {
-        "server": "62.60.184.65",
-        "port": 2053,
+        "server": "ariobarzanes.ir.igakwvwa.info",
+        "port": 7443,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 150
-    },
-    {
-        "server": "87.248.144.188",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 150
-    },
-    {
-        "server": "194.110.210.199",
-        "port": 8080,
-        "secret": "eeeed33a330f3d6a581c33d41186dfc8667777772e676f6f676c652e636f6d",
         "latency": 151
     }
 ]
