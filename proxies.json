@@ -1,92 +1,92 @@
 [
     {
-        "server": "85.133.196.80",
+        "server": "0418.ir.meli-n13.info",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 97
+        "latency": 106
     },
     {
-        "server": "62.60.223.40",
-        "port": 8080,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 99
-    },
-    {
-        "server": "85.133.219.41",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 99
-    },
-    {
-        "server": "85.133.196.125",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 100
+        "server": "212.118.53.195",
+        "port": 443,
+        "secret": "dd4482437e89f9af8929514eee7faaf61f",
+        "latency": 134
     },
     {
         "server": "45.43.92.149",
         "port": 443,
         "secret": "dd91e22862830fa52c8ccba7309574af6b",
-        "latency": 100
+        "latency": 145
     },
     {
-        "server": "62.60.184.25",
-        "port": 8880,
+        "server": "62.60.223.10",
+        "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 104
+        "latency": 147
     },
     {
-        "server": "2.27.243.130",
-        "port": 7443,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 107
-    },
-    {
-        "server": "62.60.184.210",
-        "port": 8880,
+        "server": "62.60.223.25",
+        "port": 8080,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 107
+        "latency": 147
     },
     {
-        "server": "85.133.199.88",
+        "server": "62.60.223.65",
+        "port": 8080,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 147
+    },
+    {
+        "server": "62.60.223.30",
+        "port": 8080,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 148
+    },
+    {
+        "server": "85.133.196.125",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 110
+        "latency": 148
     },
     {
-        "server": "62.60.184.100",
+        "server": "87.248.144.92",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 110
+        "latency": 149
     },
     {
-        "server": "87.248.144.142",
-        "port": 8880,
+        "server": "parts.kemerovo.online",
+        "port": 443,
+        "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
+        "latency": 149
+    },
+    {
+        "server": "62.60.184.120",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 150
+    },
+    {
+        "server": "85.133.219.41",
+        "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 110
+        "latency": 150
     },
     {
-        "server": "62.60.184.220",
+        "server": "62.60.184.65",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 150
+    },
+    {
+        "server": "87.248.144.188",
         "port": 2096,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 112
+        "latency": 150
     },
     {
-        "server": "168.119.142.36",
-        "port": 443,
-        "secret": "dd79e7010200010007f0030386e24c3add",
-        "latency": 113
-    },
-    {
-        "server": "80.47.31.106",
-        "port": 443,
-        "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65",
-        "latency": 115
-    },
-    {
-        "server": "62.60.184.159",
-        "port": 2096,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 116
+        "server": "194.110.210.199",
+        "port": 8080,
+        "secret": "eeeed33a330f3d6a581c33d41186dfc8667777772e676f6f676c652e636f6d",
+        "latency": 151
     }
 ]
