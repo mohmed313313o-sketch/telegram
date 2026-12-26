@@ -1,92 +1,92 @@
 [
     {
-        "server": "217.28.130.54",
+        "server": "85.133.219.48",
         "port": 8443,
-        "secret": "ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
-        "latency": 70
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 140
+    },
+    {
+        "server": "85.133.219.120",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 143
     },
     {
         "server": "85.133.196.125",
         "port": 8443,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
+        "latency": 144
     },
     {
-        "server": "85.133.196.65",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 148
-    },
-    {
-        "server": "62.60.223.40",
-        "port": 8080,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 149
-    },
-    {
-        "server": "212.108.98.9",
+        "server": "85.133.200.234",
         "port": 443,
-        "secret": "dd1603010200010001fc030386e24c3add",
-        "latency": 151
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "latency": 144
     },
     {
-        "server": "87.248.144.188",
+        "server": "62.60.184.224",
+        "port": 8880,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 145
+    },
+    {
+        "server": "62.60.184.200",
         "port": 2096,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 154
+        "latency": 145
+    },
+    {
+        "server": "62.60.184.148",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 145
+    },
+    {
+        "server": "62.60.184.210",
+        "port": 8880,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "latency": 145
+    },
+    {
+        "server": "62.60.184.230",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 146
+    },
+    {
+        "server": "62.60.184.116",
+        "port": 2096,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 146
+    },
+    {
+        "server": "62.60.184.63",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 146
     },
     {
         "server": "87.248.144.92",
         "port": 2053,
         "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 154
+        "latency": 146
     },
     {
-        "server": "62.60.184.76",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 159
+        "server": "62.60.184.65",
+        "port": 2053,
+        "secret": "79e344818749bd7ac519130220c25d09",
+        "latency": 146
     },
     {
         "server": "87.248.144.142",
         "port": 8880,
         "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 159
+        "latency": 146
     },
     {
-        "server": "web.esantion.info",
-        "port": 2020,
-        "secret": "00000000000000000000000000000000",
-        "latency": 161
-    },
-    {
-        "server": "62.60.184.22",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 161
-    },
-    {
-        "server": "62.60.184.203",
-        "port": 8880,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 163
-    },
-    {
-        "server": "62.60.184.157",
-        "port": 2053,
-        "secret": "79e344818749bd7ac519130220c25d09",
-        "latency": 164
-    },
-    {
-        "server": "79.137.196.223",
-        "port": 3443,
-        "secret": "eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d",
-        "latency": 165
-    },
-    {
-        "server": "178.105.210.70",
-        "port": 8443,
-        "secret": "104462821249bd7ac519130220c25d09",
-        "latency": 167
+        "server": "212.118.53.195",
+        "port": 443,
+        "secret": "dd4482437e89f9af8929514eee7faaf61f",
+        "latency": 148
     }
 ]
